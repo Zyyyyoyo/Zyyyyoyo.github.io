@@ -68,3 +68,19 @@ document.querySelectorAll('.comparison input').forEach(input => {
   frame.classList.add('ready');
 });
 document.getElementById('drag-hint').hidden = false;
+
+// The links still open the original figure if the browser lacks native dialogs.
+const teaser = document.getElementById('teaser');
+if (teaser?.showModal) {
+  document.querySelectorAll('[data-teaser]').forEach(link => {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      teaser.showModal();
+    });
+  });
+  teaser.addEventListener('click', event => {
+    if (event.target === teaser) teaser.close();
+  });
+}

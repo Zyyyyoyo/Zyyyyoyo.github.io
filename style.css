@@ -127,7 +127,33 @@ h3 { font-size: 1.05rem; line-height: 1.4; margin-bottom: .24rem; text-wrap: bal
 h3 a, .authors a { color: inherit; }
 .authors, .venue { font-style: italic; }
 .authors strong { color: #455166; }
+.authors a { white-space: nowrap; }
+.authors sup { margin-left: .1em; font-size: .72em; line-height: 0; font-style: normal; }
+.contribution { font-size: .91rem; }
 .paper-links { margin-top: .35rem; gap: .25rem 1rem; }
+[data-teaser].thumbnail { cursor: zoom-in; }
+#teaser {
+  width: min(73rem, 96vw);
+  max-width: none;
+  border: 0;
+  border-radius: .75rem;
+  padding: .5rem clamp(.6rem, 2vw, 1.4rem) 1rem;
+  color: var(--ink);
+}
+#teaser::backdrop { background: rgb(16 25 43 / 68%); }
+#teaser form { display: flex; align-items: center; justify-content: space-between; }
+#teaser button {
+  background: none;
+  color: var(--link);
+  border: 0;
+  min-height: 2.75rem;
+  padding: .2rem .4rem;
+  font: inherit;
+  cursor: pointer;
+}
+#teaser button:hover { text-decoration: underline; }
+#teaser img { max-height: 76vh; object-fit: contain; }
+html:has(#teaser[open]) { overflow: hidden; }
 .updates { list-style: none; padding: 0; }
 .updates li {
   display: grid;
