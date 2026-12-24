@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Youyou Zhang | ShanghaiTech University</title>
+  <meta name="description" content="Youyou Zhang is a master’s student in the Robot Interaction and Manipulation Lab at ShanghaiTech University, studying 3D perception for dexterous robotic hands.">
+  <link rel="canonical" href="https://zyyyyoyo.github.io/">
+  <meta property="og:title" content="Youyou Zhang">
+  <meta property="og:description" content="Robot perception and dexterous manipulation at ShanghaiTech University.">
+  <meta property="og:url" content="https://zyyyyoyo.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="https://zyyyyoyo.github.io/assets/youyou-zhang.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/yz.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header class="profile">
+    <h1>Youyou Zhang</h1>
+    <img class="portrait" src="assets/youyou-zhang.webp" width="660" height="880" alt="Youyou Zhang outdoors with a camera" fetchpriority="high">
+    <div class="bio">
+      <p>I am a master’s student at <a href="https://www.shanghaitech.edu.cn/en/">ShanghaiTech University</a>. I work with <a href="https://sist.shanghaitech.edu.cn/xcx_en/main.htm">Prof.&nbsp;Chenxi&nbsp;Xiao</a> in the Robot Interaction and Manipulation Lab at the <a href="https://star-center.shanghaitech.edu.cn/">ShanghaiTech Automation and Robotics (STAR)&nbsp;Center</a>.</p>
+      <p>My research focuses on robot perception for dexterous manipulation. I study how to track a robotic hand in 3D using a single RGB-D camera, even when an object hides some of its fingers.</p>
+    </div>
+    <div class="profile-links">
+      <a href="https://github.com/Zyyyyoyo">GitHub</a>
+      <a href="https://rim-laboratory.github.io/">RIM Lab</a>
+    </div>
+  </header>
+
+  <main>
+    <nav class="sections" aria-label="Profile sections">
+      <a id="tab-research" href="#research">Research</a>
+      <a id="tab-demos" href="#demos">Demos</a>
+      <a id="tab-news" href="#news">News</a>
+    </nav>
+
+    <section id="research" aria-labelledby="tab-research">
+      <h2>Under Review</h2>
+      <article class="publication">
+        <a class="thumbnail" href="https://manitrack.github.io/" aria-label="ManiTrack project page">
+          <img src="assets/manitrack.webp" width="672" height="378" alt="Joint tracking on several robotic hands in ManiTrack">
+        </a>
+        <div>
+          <h3><a href="https://manitrack.github.io/">ManiTrack: Real-Time Visibility-Aware URDF-Constrained 3D State Tracking for Dexterous Robotic Hands</a></h3>
+          <p class="authors"><strong>Youyou Zhang</strong>, <a href="https://ferryrain.github.io/">Feiyu Zhao</a>, <a href="https://sist.shanghaitech.edu.cn/xcx_en/main.htm">Chenxi Xiao</a></p>
+          <p class="venue">2027 IEEE International Conference on Robotics and Automation (ICRA)</p>
+          <div class="paper-links">
+            <a href="https://manitrack.github.io/">Webpage</a>
+            <a href="#demos">Tracking demo</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="demos" aria-labelledby="tab-demos">
+      <h2>ManiTrack in real scenes</h2>
+      <p class="explanation">ManiTrack estimates the pose of a robotic hand from a single camera. The colored dots mark predicted joints and fingertips.<span hidden id="drag-hint"> Drag the divider to compare each prediction with the original image.</span></p>
+      <div class="examples">
+        <figure>
+          <div class="comparison">
+            <img src="assets/inspire-rgb.webp" width="480" height="480" loading="lazy" alt="An Inspire Hand with fingers extended">
+            <img class="prediction" src="assets/inspire-2d.webp" width="480" height="480" loading="lazy" alt="Predicted joints on the open Inspire Hand">
+            <input type="range" min="0" max="100" value="42" aria-label="Inspire Hand, original image coverage" hidden>
+          </div>
+          <figcaption>Inspire Hand</figcaption>
+        </figure>
+        <figure>
+          <div class="comparison">
+            <img src="assets/xhand-rgb.webp" width="480" height="480" loading="lazy" alt="An XHand with its fingers curled">
+            <img class="prediction" src="assets/xhand-2d.webp" width="480" height="480" loading="lazy" alt="Predicted joints on the closed XHand">
+            <input type="range" min="0" max="100" value="42" aria-label="XHand, original image coverage" hidden>
+          </div>
+          <figcaption>XHand</figcaption>
+        </figure>
+      </div>
+      <p class="more"><a href="https://manitrack.github.io/">View full 3D results on the project page</a></p>
+    </section>
+
+    <section id="news" aria-labelledby="tab-news">
+      <h2 class="visually-hidden">News</h2>
+      <ul class="updates">
+        <li><time datetime="2026-09">2026-09</time>
+          <span>We launched the <a href="https://manitrack.github.io/">ManiTrack project page</a> with 3D tracking results from simulations and <a href="#demos">real robotic hands</a>.</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://github.com/Zyyyyoyo/Zyyyyoyo.github.io">Source code</a>
+    <span aria-hidden="true">·</span>
+    Design inspired by <a href="https://ferryrain.github.io/">Feiyu Zhao’s homepage</a>.
+  </footer>
+</body>
+</html>
